@@ -9,3 +9,7 @@ npm-debug.log*
 .DS_Store
 Thumbs.db
 .vscode/
+# Private diagnostic and admin scripts
+server/check-orders.js
+server/check-users.js
+server/reset-admin-password.js
