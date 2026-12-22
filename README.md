@@ -255,7 +255,29 @@ http://localhost:5173
 - Advanced analytics dashboard.
 - Cloud deployment.
 
+## 📸 Project Screenshots
 
+### 1. Homepage
+
+![RentEase Homepage](screenshots/homepage.webp)
+
+### 2. Product Catalog
+
+![Product Catalog](screenshots/products.webp)
+
+### 3. Product Details & Rental Pricing
+
+![Product Details](screenshots/product-details.webp)
+
+### 4. My Orders
+
+![My Orders](screenshots/myorders.webp)
+
+### 5. Admin Dashboard
+
+![Admin Dashboard](screenshots/admin-dashboard.webp)
+
+---
 
 ## 👨‍💻 Developer
 
